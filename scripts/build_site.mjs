@@ -65,7 +65,7 @@ const card = `<!doctype html>
 <title>${esc(shortName)} — curso gratis</title>
 <meta name="description" content="${esc(name)}. Curso y herramientas para aprender en español, sin conexión.">
 <meta name="theme-color" content="${esc(bg)}">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
 <style>
   :root { --fg:${esc("#1a2733")}; --bg:${esc(bg)}; }
   * { box-sizing:border-box; }
